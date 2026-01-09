@@ -22,9 +22,9 @@ void loop() {
   // Move motor forward at half speed
   digitalWrite(in1, HIGH);
   digitalWrite(in2, LOW);
-  analogWrite(enA, 250); // 0-255 PWM value
+  analogWrite(enA, 255); // 0-255 PWM value
 
   digitalWrite(in3, HIGH);
   digitalWrite(in4, LOW);
-  analogWrite(enB, 250); // 0-255 PWM value
+  analogWrite(enB, 255); // 0-255 PWM value
 }
